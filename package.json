@@ -1,0 +1,21 @@
+{
+  "name": "yetanotherquiz",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/KitsuneScript/YetAnotherQuiz#readme",
+  "bugs": {
+    "url": "https://github.com/KitsuneScript/YetAnotherQuiz/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KitsuneScript/YetAnotherQuiz.git"
+  },
+  "license": "ISC",
+  "author": "KitsuneScript",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "nodemon --trace-warnings src/main.js",
+    "start": "node src/main.js"
+  }
+}
